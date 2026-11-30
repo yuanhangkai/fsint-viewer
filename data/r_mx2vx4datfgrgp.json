@@ -1,0 +1,17 @@
+{
+  "id": "r_mx2vx4datfgrgp",
+  "customer": "双荣",
+  "position": "8温区",
+  "dateTime": "2026-11-30 14:26",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx2vx4datfgrgp/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx2vx4datfgrgp/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx2vx4datfgrgp/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx2vx4datfgrgp/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1796019976272
+}
