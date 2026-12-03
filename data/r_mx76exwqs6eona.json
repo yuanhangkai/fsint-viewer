@@ -1,0 +1,17 @@
+{
+  "id": "r_mx76exwqs6eona",
+  "customer": "苏州伊之密",
+  "position": "48温区",
+  "dateTime": "2026-12-03 14:31",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76exwqs6eona/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76exwqs6eona/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76exwqs6eona/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76exwqs6eona/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1796279468007
+}
