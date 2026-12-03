@@ -1,0 +1,16 @@
+{
+  "id": "r_mx76kxkq3busjc",
+  "customer": "苏州伊之密",
+  "position": "84温区",
+  "dateTime": "2026-12-03 14:35",
+  "photoCount": 3,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76kxkq3busjc/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76kxkq3busjc/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx76kxkq3busjc/photo_003.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1796279747547
+}
