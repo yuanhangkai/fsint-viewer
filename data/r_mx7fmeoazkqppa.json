@@ -1,0 +1,17 @@
+{
+  "id": "r_mx7fmeoazkqppa",
+  "customer": "信舟",
+  "position": "48温区",
+  "dateTime": "2026-12-03 18:48",
+  "photoCount": 4,
+  "hasVideo": true,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx7fmeoazkqppa/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx7fmeoazkqppa/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx7fmeoazkqppa/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx7fmeoazkqppa/photo_004.jpg"
+  ],
+  "video": "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx7fmeoazkqppa/video.mp4",
+  "remark": "",
+  "updatedAt": 1796294959987
+}
