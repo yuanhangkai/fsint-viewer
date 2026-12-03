@@ -1,0 +1,17 @@
+{
+  "id": "r_mx77jelrwaodpx",
+  "customer": "苏州伊之密",
+  "position": "8温区",
+  "dateTime": "2026-12-03 15:02",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx77jelrwaodpx/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx77jelrwaodpx/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx77jelrwaodpx/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx77jelrwaodpx/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1796281355345
+}
