@@ -1,0 +1,17 @@
+{
+  "id": "r_mx8qp0mgdwduk6",
+  "customer": "广东美的",
+  "position": "36温区+16时序",
+  "dateTime": "2026-12-04 16:46",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx8qp0mgdwduk6/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx8qp0mgdwduk6/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx8qp0mgdwduk6/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mx8qp0mgdwduk6/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1796373997233
+}
