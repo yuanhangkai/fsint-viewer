@@ -1,0 +1,17 @@
+{
+  "id": "r_mxoq2c8nutjb3o",
+  "customer": "腾盛",
+  "position": "22温区",
+  "dateTime": "2026-12-15 21:13",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxoq2c8nutjb3o/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxoq2c8nutjb3o/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxoq2c8nutjb3o/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxoq2c8nutjb3o/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797340397520
+}
