@@ -1,0 +1,17 @@
+{
+  "id": "r_mxofut0ternvoh",
+  "customer": "苏州伊之密",
+  "position": "72温区",
+  "dateTime": "2026-12-15 16:27",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxofut0ternvoh/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxofut0ternvoh/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxofut0ternvoh/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxofut0ternvoh/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797323256656
+}
