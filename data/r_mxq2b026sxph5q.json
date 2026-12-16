@@ -1,0 +1,17 @@
+{
+  "id": "r_mxq2b026sxph5q",
+  "customer": "维晶",
+  "position": "6温区",
+  "dateTime": "2026-12-16 19:43",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxq2b026sxph5q/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxq2b026sxph5q/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxq2b026sxph5q/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxq2b026sxph5q/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797421446042
+}
