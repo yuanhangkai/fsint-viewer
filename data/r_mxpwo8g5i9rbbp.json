@@ -1,0 +1,17 @@
+{
+  "id": "r_mxpwo8g5i9rbbp",
+  "customer": "晶科",
+  "position": "显示屏",
+  "dateTime": "2026-12-16 17:06",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxpwo8g5i9rbbp/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxpwo8g5i9rbbp/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxpwo8g5i9rbbp/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxpwo8g5i9rbbp/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797411973396
+}
