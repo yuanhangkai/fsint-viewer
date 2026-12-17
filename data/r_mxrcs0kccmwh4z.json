@@ -1,0 +1,17 @@
+{
+  "id": "r_mxrcs0kccmwh4z",
+  "customer": "怡乐",
+  "position": "12温区",
+  "dateTime": "2026-12-17 17:24",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxrcs0kccmwh4z/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxrcs0kccmwh4z/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxrcs0kccmwh4z/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxrcs0kccmwh4z/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797501962343
+}
