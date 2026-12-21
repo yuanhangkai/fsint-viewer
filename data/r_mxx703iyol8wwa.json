@@ -1,0 +1,16 @@
+{
+  "id": "r_mxx703iyol8wwa",
+  "customer": "麦士德福",
+  "position": "时序器",
+  "dateTime": "2026-12-21 19:29",
+  "photoCount": 3,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxx703iyol8wwa/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxx703iyol8wwa/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxx703iyol8wwa/photo_003.jpg"
+  ],
+  "video": null,
+  "remark": "14台",
+  "updatedAt": 1797852577504
+}
