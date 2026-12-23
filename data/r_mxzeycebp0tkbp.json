@@ -1,0 +1,17 @@
+{
+  "id": "r_mxzeycebp0tkbp",
+  "customer": "大森",
+  "position": "24温区",
+  "dateTime": "2026-12-23 08:47",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzeycebp0tkbp/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzeycebp0tkbp/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzeycebp0tkbp/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzeycebp0tkbp/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797986872534
+}
