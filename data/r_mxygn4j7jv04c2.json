@@ -1,0 +1,17 @@
+{
+  "id": "r_mxygn4j7jv04c2",
+  "customer": "文慧智能",
+  "position": "42温区",
+  "dateTime": "2026-12-22 16:47",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxygn4j7jv04c2/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxygn4j7jv04c2/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxygn4j7jv04c2/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxygn4j7jv04c2/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797986814249
+}
