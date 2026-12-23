@@ -1,0 +1,16 @@
+{
+  "id": "r_mxzezhd5n7sz0o",
+  "customer": "麦士德福",
+  "position": "时序器",
+  "dateTime": "2026-12-23 08:48",
+  "photoCount": 3,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzezhd5n7sz0o/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzezhd5n7sz0o/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_mxzezhd5n7sz0o/photo_003.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1797986921611
+}
