@@ -1,0 +1,17 @@
+{
+  "id": "r_my1aoi5woyklgm",
+  "customer": "重庆美的",
+  "position": "42温控+16时序",
+  "dateTime": "2026-12-24 16:23",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1aoi5woyklgm/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1aoi5woyklgm/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1aoi5woyklgm/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1aoi5woyklgm/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1798104200866
+}
