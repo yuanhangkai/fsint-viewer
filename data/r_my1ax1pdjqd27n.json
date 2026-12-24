@@ -1,0 +1,17 @@
+{
+  "id": "r_my1ax1pdjqd27n",
+  "customer": "迈斯特",
+  "position": "8温区",
+  "dateTime": "2026-12-24 16:30",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1ax1pdjqd27n/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1ax1pdjqd27n/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1ax1pdjqd27n/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1ax1pdjqd27n/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1798104205966
+}
