@@ -1,0 +1,17 @@
+{
+  "id": "r_my1amia0az6dbv",
+  "customer": "重庆美的",
+  "position": "54点温控+16时序",
+  "dateTime": "2026-12-24 16:22",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1amia0az6dbv/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1amia0az6dbv/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1amia0az6dbv/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my1amia0az6dbv/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1798103297385
+}
