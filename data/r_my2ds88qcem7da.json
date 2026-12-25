@@ -1,0 +1,17 @@
+{
+  "id": "r_my2ds88qcem7da",
+  "customer": "双荣",
+  "position": "6温区",
+  "dateTime": "2026-12-25 10:38",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my2ds88qcem7da/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my2ds88qcem7da/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my2ds88qcem7da/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my2ds88qcem7da/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "已发货",
+  "updatedAt": 1798199160271
+}
