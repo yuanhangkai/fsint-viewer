@@ -1,0 +1,16 @@
+{
+  "id": "r_my81xgbge2sdid",
+  "customer": "震雄",
+  "position": "24温区",
+  "dateTime": "2026-12-29 09:52",
+  "photoCount": 3,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81xgbge2sdid/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81xgbge2sdid/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81xgbge2sdid/photo_003.jpg"
+  ],
+  "video": null,
+  "remark": "已发货",
+  "updatedAt": 1798509256082
+}
