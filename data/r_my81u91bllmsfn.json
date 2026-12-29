@@ -1,0 +1,17 @@
+{
+  "id": "r_my81u91bllmsfn",
+  "customer": "占瑞",
+  "position": "6温区",
+  "dateTime": "2026-12-29 09:50",
+  "photoCount": 4,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81u91bllmsfn/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81u91bllmsfn/photo_002.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81u91bllmsfn/photo_003.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my81u91bllmsfn/photo_004.jpg"
+  ],
+  "video": null,
+  "remark": "已发货",
+  "updatedAt": 1798509053649
+}
