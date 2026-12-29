@@ -1,0 +1,15 @@
+{
+  "id": "r_my8jw9ypb0kej0",
+  "customer": "苏州伊之密",
+  "position": "配件",
+  "dateTime": "2026-12-29 18:15",
+  "photoCount": 2,
+  "hasVideo": false,
+  "photos": [
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my8jw9ypb0kej0/photo_001.jpg",
+    "https://fsint-1300-1484168074.cos.ap-guangzhou.myqcloud.com/records/r_my8jw9ypb0kej0/photo_002.jpg"
+  ],
+  "video": null,
+  "remark": "",
+  "updatedAt": 1798539362291
+}
